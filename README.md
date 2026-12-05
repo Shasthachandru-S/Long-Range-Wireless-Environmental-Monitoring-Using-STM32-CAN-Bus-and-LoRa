@@ -493,6 +493,7 @@ license file if you intend to formally grant reuse, modification, and
 distribution rights.
 <img width="1600" height="719" alt="image" src="https://github.com/user-attachments/assets/50bbe523-9278-4ca6-9fb6-8d5a431875d6" />
 <img width="1600" height="719" alt="image" src="https://github.com/user-attachments/assets/0e69b1cb-42a0-4326-a244-1758bdd5c177" />
-<img width="719" height="1600" alt="components_lora" src="https://github.com/user-attachments/assets/a6622765-6e54-4112-a7a6-428f2d2f931e" />
-
-<img width="719" height="1600" alt="image" src="https://github.com/user-attachments/assets/74add487-190c-41fc-aae8-50cf32a4e73e" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a6622765-6e54-4112-a7a6-428f2d2f931e" width="49%" />
+  <img src="https://github.com/user-attachments/assets/74add487-190c-41fc-aae8-50cf32a4e73e" width="49%" />
+</p>

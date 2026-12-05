@@ -1,4 +1,3 @@
-
 # STM32 + ESP32 + Arduino UNO CAN-to-LoRa Wireless Communication Using MCP2515
 
 ### DHT11 Temperature & Humidity Monitoring System

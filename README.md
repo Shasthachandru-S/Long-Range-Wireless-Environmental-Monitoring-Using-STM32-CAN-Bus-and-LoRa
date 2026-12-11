@@ -16,7 +16,7 @@ converts the received temperature and humidity values into an ASCII data
 packet and transmits the packet wirelessly using an SX1278 (Ra-02) LoRa
 module.
 
-At the receiver side, another SX1278 LoRa module connected to an Arduino
+At the receiver side, another SX1278 (Ra-02) LoRa module connected to an Arduino
 UNO receives the wireless packet. The Arduino UNO extracts the
 temperature and humidity values and displays them on a 16x2 I2C LCD. The
 received packet information, RSSI, and SNR are also displayed on the

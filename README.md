@@ -480,7 +480,6 @@ Humidity: 65%
     conditions.
 
 ## Author
-
 **Shastha Chandru S**
 
 Embedded Systems \| STM32 \| ESP32 \| CAN Bus \| LoRa
